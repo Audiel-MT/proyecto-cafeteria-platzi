@@ -2,6 +2,7 @@
 
 # Importamos nuestros archivos.
 from menu import mostrar_menu
+from pedidos import pedir_cafe
 
 # Creamos una función con el mismo nombre de nuestro archivo.
 def main():
@@ -13,7 +14,7 @@ def main():
 
         if opcion == "1":
             # Pedir un cafe.
-            pass
+            pedir_cafe()
         elif opcion == "2":
             # Ver historial.
             pass
