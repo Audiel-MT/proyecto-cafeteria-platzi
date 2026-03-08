@@ -1,9 +1,13 @@
 # Este es nuestro archivo principal (main.py).
 
+# Importamos nuestros archivos.
+from menu import mostrar_menu
+
 # Creamos una función con el mismo nombre de nuestro archivo.
 def main():
     while True:
-        # Mostramos el menu.
+        # Llamamos a nuestra función mostrar_menu.
+        mostrar_menu()
         # Y creamos una entrada de texto para el usuario.
         opcion = input("Selecciona una opción: ")
 
