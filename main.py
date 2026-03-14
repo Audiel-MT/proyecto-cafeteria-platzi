@@ -3,6 +3,7 @@
 # Importamos nuestros archivos.
 from menu import mostrar_menu
 from pedidos import pedir_cafe
+from historial import ver_historial
 
 # Creamos una función con el mismo nombre de nuestro archivo.
 def main():
@@ -17,7 +18,7 @@ def main():
             pedir_cafe()
         elif opcion == "2":
             # Ver historial.
-            pass
+            ver_historial()
         elif opcion == "3":
             # Muestra el un mensaje y rompe nuestro bucle 'while'.
             print("\nMuchas gracias por haber tomado nuestros riquísimos cafés.")
